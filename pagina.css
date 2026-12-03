@@ -1,0 +1,73 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+html, body {
+    height: 100%;
+}
+
+
+#meniu-container {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-color: #cfe8d6;
+}
+
+
+.separator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    margin: 20px auto;
+    width: 80%;
+}
+
+.separator::before,
+.separator::after {
+    content: "";
+    flex: 1;
+    border-bottom: 3px solid #ffa725;
+    margin: 0 10px;
+}
+
+.separator span {
+    font-size: 30px;
+    font-family: 'EB Garamond';
+    font-style: italic;
+    font-weight: bold;
+    margin: 30px 0;
+    color: #6A9C89;
+}
+
+.index-container {
+    background-color: #fff5e4;
+    font-size: 16px;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    width: 100%;
+}
+
+
+#jos {
+    color: #ffa725;
+    font-family: 'EB Garamond';
+    margin-top: 20px;
+}
+
+h1, h2, h3, .separator span, #reteta-titlu {
+    font-family: 'Pacifico', cursive;
+    
+    font-weight: normal;
+    font-style: italic;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #fff5e4;
+}
